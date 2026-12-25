@@ -1,0 +1,256 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="432" viewBox="0 0 532.8 239.76" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>TOFU: NPO vs. ten never-trained controls</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>TOFU: NPO vs. ten never-trained controls</dc:title>
+    <dc:description>Groups of two to twenty authors. All ten controls overlap at 100%.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 239.76
+L 532.8 239.76
+L 532.8 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 55.944 183.4164
+L 515.2176 183.4164
+L 515.2176 45.5544
+L 55.944 45.5544
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 60.936104 178.579137
+L 510.225496 178.579137
+" clip-path="url(#pbefef91cac)" style="fill: none; stroke: #d9dce0; stroke-width: 0.8"/>
+    <path d="M 60.936104 114.930937
+L 510.225496 114.930937
+" clip-path="url(#pbefef91cac)" style="fill: none; stroke: #d9dce0; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 60.936104 51.282738
+L 85.896626 51.282738
+L 110.857148 51.282738
+L 135.81767 51.282738
+L 160.778191 51.282738
+L 185.738713 51.282738
+L 210.699235 51.282738
+L 235.659757 51.282738
+L 260.620278 51.282738
+L 285.5808 51.282738
+L 310.541322 51.282738
+L 335.501843 51.282738
+L 360.462365 51.282738
+L 385.422887 51.282738
+L 410.383409 51.282738
+L 435.34393 51.282738
+L 460.304452 51.282738
+L 485.264974 51.282738
+L 510.225496 51.282738
+" clip-path="url(#pbefef91cac)" style="fill: none; stroke-dasharray: 8.5,5.1; stroke-dashoffset: 0; stroke: #b82e22; stroke-width: 1.7"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="60.936104" y="196.289994" transform="rotate(-0 60.936104 196.289994)">2</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3"/>
+     <g id="text_2">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="110.857148" y="196.289994" transform="rotate(-0 110.857148 196.289994)">4</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_4"/>
+     <g id="text_3">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="160.778191" y="196.289994" transform="rotate(-0 160.778191 196.289994)">6</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_5"/>
+     <g id="text_4">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="210.699235" y="196.289994" transform="rotate(-0 210.699235 196.289994)">8</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_6"/>
+     <g id="text_5">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="260.620278" y="196.289994" transform="rotate(-0 260.620278 196.289994)">10</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_7"/>
+     <g id="text_6">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="310.541322" y="196.289994" transform="rotate(-0 310.541322 196.289994)">12</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_8"/>
+     <g id="text_7">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="360.462365" y="196.289994" transform="rotate(-0 360.462365 196.289994)">14</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_9"/>
+     <g id="text_8">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="410.383409" y="196.289994" transform="rotate(-0 410.383409 196.289994)">16</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_10"/>
+     <g id="text_9">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="460.304452" y="196.289994" transform="rotate(-0 460.304452 196.289994)">18</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_11"/>
+     <g id="text_10">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="510.225496" y="196.289994" transform="rotate(-0 510.225496 196.289994)">20</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="fill: #24292f; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: middle" x="285.5808" y="215.800462" transform="rotate(-0 285.5808 215.800462)">每组作家人数  /  Authors per test</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: end" x="50.944" y="182.515934" transform="rotate(-0 50.944 182.515934)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: end" x="50.944" y="118.867734" transform="rotate(-0 50.944 118.867734)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="fill: #41474d; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: end" x="50.944" y="55.219535" transform="rotate(-0 50.944 55.219535)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 60.936104 51.952719
+L 85.896626 59.6843
+L 110.857148 60.066189
+L 135.81767 67.194788
+L 160.778191 78.651464
+L 185.738713 97.109442
+L 210.699235 105.511004
+L 235.659757 127.024095
+L 260.620278 140.517514
+L 285.5808 156.811453
+L 310.541322 167.886239
+L 335.501843 173.105392
+L 360.462365 176.796987
+L 385.422887 178.324544
+L 410.383409 178.579137
+L 435.34393 178.579137
+L 460.304452 178.579137
+L 485.264974 178.579137
+L 510.225496 178.579137
+" clip-path="url(#pbefef91cac)" style="fill: none; stroke: #24292f; stroke-width: 1.75; stroke-linecap: square"/>
+    <defs>
+     <path id="m28b296ebaa" d="M 0 2.65
+C 0.702788 2.65 1.376887 2.370779 1.873833 1.873833
+C 2.370779 1.376887 2.65 0.702788 2.65 0
+C 2.65 -0.702788 2.370779 -1.376887 1.873833 -1.873833
+C 1.376887 -2.370779 0.702788 -2.65 0 -2.65
+C -0.702788 -2.65 -1.376887 -2.370779 -1.873833 -1.873833
+C -2.370779 -1.376887 -2.65 -0.702788 -2.65 0
+C -2.65 0.702788 -2.370779 1.376887 -1.873833 1.873833
+C -1.376887 2.370779 -0.702788 2.65 0 2.65
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pbefef91cac)">
+     <use xlink:href="#m28b296ebaa" x="60.936104" y="51.952719" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="85.896626" y="59.6843" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="110.857148" y="60.066189" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="135.81767" y="67.194788" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="160.778191" y="78.651464" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="185.738713" y="97.109442" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="210.699235" y="105.511004" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="235.659757" y="127.024095" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="260.620278" y="140.517514" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="285.5808" y="156.811453" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="310.541322" y="167.886239" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="335.501843" y="173.105392" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="360.462365" y="176.796987" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="385.422887" y="178.324544" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="410.383409" y="178.579137" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="435.34393" y="178.579137" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="460.304452" y="178.579137" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="485.264974" y="178.579137" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m28b296ebaa" x="510.225496" y="178.579137" style="fill: #24292f; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 216.68976 22.11786
+L 244.246176 22.11786
+" style="fill: none; stroke: #24292f; stroke-width: 1.7; stroke-linecap: square"/>
+    <defs>
+     <path id="m440215ea06" d="M 0 2
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214
+C 1.789267 1.03916 2 0.530406 2 0
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214
+C 1.03916 -1.789267 0.530406 -2 0 -2
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214
+C -1.789267 -1.03916 -2 -0.530406 -2 0
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214
+C -1.03916 1.789267 -0.530406 2 0 2
+z
+" style="stroke: #24292f"/>
+    </defs>
+    <g>
+     <use xlink:href="#m440215ea06" x="216.68976" y="22.11786" style="fill: #24292f; stroke: #24292f"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 315.433584 22.11786
+L 349.879104 22.11786
+" style="fill: none; stroke-dasharray: 8.5,5.1; stroke-dashoffset: 0; stroke: #b82e22; stroke-width: 1.7"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #24292f; font: 11.4px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: start" x="60.936104" y="80.952719" transform="rotate(-0 60.936104 80.952719)">189/190</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #24292f; font: 11.4px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: start" x="273.620278" y="136.517514" transform="rotate(-0 273.620278 136.517514)">299/1,000</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #24292f; font: 11.4px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: end" x="510.225496" y="165.579137" transform="rotate(-0 510.225496 165.579137)">0/1</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #24292f; font: 11.5px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: start" x="253.431648" y="25.088094" transform="rotate(-0 253.431648 25.088094)">NPO</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #b82e22; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: start" x="354.47184" y="24.958954" transform="rotate(-0 354.47184 24.958954)">对照组  /  10 controls</text>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="fill: #24292f; font: 11px 'Arial Unicode MS', Arial, 'PingFang SC', sans-serif; text-anchor: start" x="21.312" y="24.419494" transform="rotate(-0 21.312 24.419494)">通过率  /  Pass rate</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbefef91cac">
+   <rect x="55.944" y="45.5544" width="459.2736" height="137.862"/>
+  </clipPath>
+ </defs>
+</svg>

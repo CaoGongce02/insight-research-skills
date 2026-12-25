@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="224" viewBox="0 0 1080 224" role="img" aria-labelledby="title desc">
+  <title id="title">见地 · Insight Research Skills</title>
+  <desc id="desc">One red point well away from a line of black dots.</desc>
+  <rect width="1080" height="224" fill="white"/>
+  <g fill="#171819" transform="translate(36 26) scale(1.18) skewX(-5)">
+    <!-- 见 -->
+    <path d="M31 21Q36 20 45 25L43 42 42 77Q42 90 36 91Q30 87 30 79L32 36Q32 25 31 21Z"/>
+    <path d="M35 27Q59 22 91 12L99 12Q114 20 113 24Q107 33 105 46L101 74Q100 83 93 87Q87 83 88 74L94 24Q75 27 53 35Q45 37 35 27Z"/>
+    <path d="M61 40Q68 37 78 46Q76 51 74 58C68 93 48 119 4 136Q32 118 47 98C60 78 64 53 61 40Z"/>
+    <path d="M64 70Q78 68 81 78Q76 91 77 107C78 116 87 117 102 114Q114 112 118 89L122 106Q132 118 121 123Q107 130 87 128C62 127 61 116 65 91Q67 74 64 70Z"/>
+    <!-- 地 -->
+    <path d="M129 64Q135 64 148 59L172 50Q178 49 181 56Q179 61 145 71Q134 75 129 64Z"/>
+    <path d="M145 25Q154 24 163 33Q160 48 158 97L147 101Q151 43 145 25Z"/>
+    <path d="M125 99Q132 101 143 96L180 80Q174 91 139 111Q133 114 125 99Z"/>
+    <path d="M167 72C183 68 225 41 244 32Q255 34 258 41Q255 48 253 60C251 82 246 92 238 94L223 78Q236 82 237 72L241 46Q220 56 185 78Q175 82 167 72Z"/>
+    <path d="M206 9Q211 6 224 14C222 24 222 31 221 45L219 93Q218 102 213 105Q207 101 207 92L209 32Q210 16 206 9Z"/>
+    <path d="M177 37Q185 36 193 44C191 59 186 97 190 108Q194 119 228 115C253 113 256 111 261 85Q264 104 269 111C276 121 253 128 230 129C187 131 175 125 175 106Q176 85 179 56Q180 45 177 37Z"/>
+  </g>
+  <g fill="#171819" font-family="Georgia, 'Times New Roman', serif">
+    <text x="393" y="104" font-size="70" letter-spacing="-2.3">Insight</text>
+    <text x="396" y="162" font-size="42" font-style="italic" letter-spacing="-0.65">Research Skills</text>
+  </g>
+  <g fill="#202125">
+    <path d="M724 177L1044 47" stroke="#b4b6b6" stroke-width="2"/>
+    <circle cx="741" cy="164" r="6"/>
+    <circle cx="763" cy="170" r="5.6"/>
+    <circle cx="789" cy="147" r="6"/>
+    <circle cx="817" cy="135" r="5.8"/>
+    <circle cx="848" cy="133" r="6.1"/>
+    <circle cx="872" cy="111" r="5.7"/>
+    <circle cx="899" cy="111" r="5.8"/>
+    <circle cx="927" cy="86" r="5.6"/>
+    <circle cx="957" cy="89" r="6.1"/>
+    <circle cx="988" cy="66" r="5.7"/>
+    <circle cx="1023" cy="53" r="5.9"/>
+    <circle cx="819" cy="49" r="11.2" fill="#dc3023"/>
+  </g>
+</svg>

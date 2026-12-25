@@ -1,0 +1,23 @@
+name: "使用反馈 / Field notes"
+description: "哪一步改变了你的判断，或者反倒碍了事？ What helped or got in the way?"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里是公开页面。请用虚构的小例子，不要贴未公开的研究、审稿意见、聊天记录、账号或密钥。
+        This is public. Use a made-up example. Leave out unpublished work, reviews, chats and credentials.
+  - type: input
+    id: skill
+    attributes:
+      label: "用的是哪个 Skill？ / Which skill?"
+      placeholder: "story-and-experiments · Codex"
+  - type: textarea
+    id: experience
+    attributes:
+      label: "你当时要解决什么问题？ / What were you trying to figure out?"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "哪一步有用、没用，或者该删掉？ / What helped, failed or could be removed?"
